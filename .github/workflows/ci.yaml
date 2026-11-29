@@ -89,7 +89,7 @@ jobs:
         with:
           sparse-checkout: |
             terraform/
-      - uses: hashicorp/setup-terraform@b75000b53e9ce4de2b4712237bbdb711bdc92aba
+      - uses: hashicorp/setup-terraform@2240916f1124e3c972633b28c8ef852166b36551
       - name: Init and validate .tf files for bootstrap
         run: |
           cd terraform/bootstrap/
